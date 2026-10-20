@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # US Legal Framework — Business Account Blocking
 
 ## 1. Federal Civil Rights Claims
